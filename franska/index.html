@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Franská říše</title>
+<style>
+  :root{--bg:#0e1424;--panel:#1a2238;--line:#33406a;--acc:#f2c14a;--ink:#f3eefa;--muted:#b8a9c8}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(ellipse at top,#1e2e5a,var(--bg) 60%);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
+  header{text-align:center;margin-bottom:16px}
+  h1{font-size:clamp(28px,6vw,54px);margin:4px 0 0;color:var(--acc);letter-spacing:1px}
+  .sub{color:var(--muted);font-size:clamp(15px,2.4vw,19px)}
+  .icons{font-size:clamp(26px,5vw,40px);letter-spacing:8px}
+  .player{background:#000;border:3px solid var(--acc);border-radius:12px;overflow:hidden;box-shadow:0 10px 40px #000a}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+  .tip{color:var(--muted);text-align:center;margin:8px 0 0;font-size:15px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .box{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+  .box h2{margin:0 0 10px;color:var(--acc);font-size:22px}
+  .full{grid-column:1/-1}
+  .chap{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;font:inherit;font-size:17px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:8px 4px;cursor:pointer}
+  .chap:hover{background:#26345a}
+  .chap.now{background:#2e4470;color:#fff}
+  .chap b{color:var(--acc);min-width:56px;font-variant-numeric:tabular-nums}
+  .skup{margin:10px 0 4px;color:var(--acc);font-weight:800}
+  .druh{font-size:15px;padding:3px 0;border-bottom:1px solid var(--line)}
+  .druh b{color:#fff}
+  .druh span{color:var(--muted)}
+  footer{text-align:center;color:var(--muted);margin-top:28px;font-size:13px}
+  details summary{cursor:pointer;color:var(--acc);font-weight:bold}
+  details ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icons">👑⚔️📜</div>
+    <h1>FRANSKÁ ŘÍŠE</h1>
+    <div class="sub">Rodokmen moci s Marcusem · Chlodvík a Merovejci, majordomové, Karel Martel, Pipin Krátký, Karel Veliký, karolinská renesance, Verdunská smlouva 843 · kvíz z pracovního listu · 14 minut</div>
+  </header>
+
+  <div class="player"><video id="v" src="video/franska.mp4" poster="miniatura.jpg" controls preload="metadata" playsinline></video></div>
+  <p class="tip">📱 Na mobilu otoč telefon na šířku a dej celou obrazovku ⛶ · V kvízu zastav video a zkus odpovědět dřív, než uběhne 5 vteřin! · 📝 Písemka v pátek 4. 12.</p>
+
+  <div class="grid">
+    <div class="box">
+      <h2>🎬 Kapitoly (klikni a video skočí)</h2>
+      <div id="chapters"></div>
+    </div>
+    <div class="box">
+      <h2>📋 Tahák na písemku</h2>
+      <div class="skup">Vznik</div>
+      <div class="druh"><b>5. st. n. l.</b> <span>– Franská říše na území dnešní Francie.</span></div>
+      <div class="druh"><b>Chlodvík</b> <span>– franský náčelník, sjednotil kmeny Franků s římským a keltským obyvatelstvem → založil říši a dynastii <b>Merovejců</b>; nechal se pokřtít → přijal křesťanství.</span></div>
+      <div class="druh"><b>Správa</b> <span>– hrabství (hrabě), okrajová marka = markrabství (markrabě).</span></div>
+      <div class="druh"><b>Zákoník = kodex</b> <span>(6. st.) – spojil římské a germánské zvykové právo.</span></div>
+      <div class="skup">Merovejci a Karlovci</div>
+      <div class="druh"><b>Dagobert I.</b> <span>– 7. st. znovu sjednotil říši, v době Sámovy říše.</span></div>
+      <div class="druh"><b>Majordomové</b> <span>– vysocí úředníci, správci panovníkova dvora; tuto funkci plnil rod <b>Karlovců</b>, moc Merovejců slábla.</span></div>
+      <div class="druh"><b>Karel Martel „Kladivo“</b> <span>– 732 bitva u Poitiers, porazil Araby a zastavil jejich pronikání do západní Evropy.</span></div>
+      <div class="druh"><b>Pipin III. Krátký</b> <span>– první král z Karlovců, nárok potvrdil papež (za ochranu proti Langobardům).</span></div>
+      <div class="skup">Karel Veliký</div>
+      <div class="druh"><b>Války</b> <span>– porazil Avary, Sasy, Bavory, Langobardy (Avaři ≠ Arabové!); severní Itálie, Německo; král Langobardů, langobardská železná koruna.</span></div>
+      <div class="druh"><b>800</b> <span>– papež ho korunoval na císaře.</span></div>
+      <div class="druh"><b>Sídlo</b> <span>– králové vládli ze sedla, objížděli panství, žádné sídelní město; Karel nejvíc v <b>Cáchách</b>.</span></div>
+      <div class="druh"><b>Vláda</b> <span>– příkazy písemně, tribut = daň z míru, sjednotil míry a váhy, denár = mince.</span></div>
+      <div class="druh"><b>Karolinská renesance</b> <span>– rozkvět kultury na dvoře: učenci a básníci, opisování antických děl, zakládání škol, <b>karolinská minuskula → latinka</b>.</span></div>
+      <div class="skup">Rozdělení</div>
+      <div class="druh"><b>Ludvík Pobožný</b> <span>– neudržitelnost velké říše → rozdělena mezi tři syny.</span></div>
+      <div class="druh"><b>843 Verdunská smlouva</b> <span>– Karel Holý → Francie · Lothar (nejstarší) → zaniklo · Ludvík Němec → Německo (Svatá říše římská).</span></div>
+    </div>
+
+    <div class="box full" id="kredbox">
+      <details>
+        <summary>📸 Odkud jsou fotky (volné licence)</summary>
+        <ul id="kredity"></ul>
+      </details>
+    </div>
+  </div>
+  <footer>Video vyrobil 🔱 NEPTUN PRO (s pomocí AI Claude). Kresby, mapy, hudba i hlas jsou vytvořené počítačem.</footer>
+</div>
+<script>
+const CHAPTERS = [[0, "Úvod – rodokmen moci"], [59, "1. Chlodvík (vznik říše, Merovejci, hrabství)"], [144, "2. Merovejci (Dagobert I., majordomové)"], [203, "3. Karel Martel (732 Poitiers)"], [245, "4. Pipin III. Krátký"], [276, "5. Karel Veliký (války, železná koruna)"], [340, "6. Císař (800, ze sedla, Cáchy, denár)"], [434, "7. Karolinská renesance (minuskula)"], [491, "8. Rozdělení (Verdun 843)"], [574, "9. Kvíz (12 otázek)"]];
+const KREDITY = ["Exterior of Aachen Cathedral; Exterior of Aachen City Hall; St. Foillan, Aachen; Elisenbrunnen; March 2026 in Aachen; 2026 photographs of Aachen - Qwertzu111111 (CC BY-SA 4.0)","Aachen, Innenarchitektur der Pfalzkapelle - HOWI - Horsch, Willy (CC BY-SA 3.0)","Mâcon - Église Saint-Vincent - 3.jpg - Benjamin Smith (CC BY-SA 4.0)","Tombeau Dagobert I Basilique St Denis St Denis Seine St Denis 1 - Chabe01 (CC BY-SA 4.0)","Charlemagne denier Mayence 812 814.jpg - Charlemagne. Autorité émettrice de monnaie indéterminé. Atelier monétaire. Émetteur (Public domain)","Hommage1.png - Unknown authorUnknown author (Public domain)","Karlsbrunnen - Karl der Große 2023.jpg - Sascha Faber (CC BY-SA 4.0)","Room of the Fire in the Borgo - Coronation of Charlemagne - daryl_mitchell (CC BY-SA 2.0)","Minuscule caroline.jpg -  (Public domain)","Cole Thomas The Course of Empire Destruction 1836.jpg - Thomas Cole (Public domain)","Jean Miélot, Brussels.jpg - Unknown miniaturist, Brussels Royal Library, MS 9278, fol. 10r (Public domain)","Battle Poitiers, 25 October 732 - clevelandart (CC0)","Mario Kleff Book of Kells Folio 02.jpg - Designer Mario Kleff (CC BY-SA 4.0)","Karl Aachen Rathaus - AndreasToerl (CC BY-SA 3.0)","Aachen Cathedral Karlsthron 02-edit - Arnoldius, edited by MenkinAlRire (CC BY-SA 3.0)","Basilica di San Pietro in Vaticano September 2015-1a.jpg - Alvesgaspar (CC BY-SA 4.0)","Western Empire as divided at Verdun 843.jpg - Nick Wedd (CC BY-SA 4.0)","Monza Duomo Corona ferrea.jpg - Unknown authorUnknown author (Public domain)"];
+const v = document.getElementById('v');
+const zvukZap = () => { v.muted = false; v.defaultMuted = false; v.removeAttribute('muted'); if (v.volume < 0.05) v.volume = 1; };
+zvukZap(); v.addEventListener('loadedmetadata', zvukZap); v.addEventListener('play', zvukZap);
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+const box = document.getElementById('chapters');
+CHAPTERS.forEach(([t, name]) => {
+  const b = document.createElement('button'); b.className = 'chap'; b.dataset.t = t;
+  b.innerHTML = '<b>' + fmt(t) + '</b><span></span>'; b.children[1].textContent = name;
+  b.onclick = () => { const go = () => { zvukZap(); v.currentTime = t; v.play().catch(() => {}); }; if (v.readyState >= 1) go(); else { v.addEventListener('loadedmetadata', go, { once: true }); v.load(); } v.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  box.appendChild(b);
+});
+v.addEventListener('timeupdate', () => { let cur = null; document.querySelectorAll('.chap').forEach(b => { b.classList.remove('now'); if (+b.dataset.t <= v.currentTime) cur = b; }); if (cur) cur.classList.add('now'); });
+if (!KREDITY.length) document.getElementById('kredbox').remove();
+else { const ul = document.getElementById('kredity'); KREDITY.forEach(k => { const li = document.createElement('li'); li.textContent = k; ul.appendChild(li); }); }
+</script>
+<script src="/videa/prehravac.js"></script>
+</body>
+</html>

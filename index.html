@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs" data-verze="47">
+<html lang="cs" data-verze="48">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -103,6 +103,14 @@
 
   <div id="testy"></div>
   <h2 class="sekce" id="vse-nadpis">🎬 Všechna videa</h2>
+
+  <a class="card" data-test="2026-12-04" style="border-color:#5a8ad0" href="https://luciehavrankovacz-hub.github.io/videa/franska/">
+    <div class="em">👑</div>
+    <div class="tx"><p class="tt">Franská říše – Rodokmen moci</p>
+      <div class="ds">Chlodvík a Merovejci, majordomové, Karel Martel 732, Pipin Krátký, Karel Veliký 800, karolinská renesance, Verdunská smlouva 843 + kvíz z pracovního listu</div>
+      <div class="meta">14 minut · průvodce Marcus · NEPTUN PRO</div></div>
+    <div class="go" style="background:#5a8ad0">PUSTIT</div>
+  </a>
 
   <a class="card" data-test="2026-11-19" style="border-color:#f0a040" href="https://luciehavrankovacz-hub.github.io/videa/afrika-jih/">
     <div class="em">🌍</div>
@@ -311,7 +319,7 @@
 <script>
 // Shorty: ke každému videu vpravo svislý náhled jeho Shortu (shorts/<klic>.mp4 + .jpg), přehraje se přímo tady
 (function () {
-  const SHORTY = { 'afrika-jih': ['afrika-jih'], 'slova': ['slova'], 'byzanc': ['byzanc'], 'zlomky': ['zlomky'], 'sahel': ['sahel'], 'ryby': ['ryby'], 'anglictina-unit5': ['anglictina-unit5'], 'stehovani-narodu': ['stredovek', 'stehovani-narodu'], 'strunatci': ['strunatci'],
+  const SHORTY = { 'franska': ['franska'], 'afrika-jih': ['afrika-jih'], 'slova': ['slova'], 'byzanc': ['byzanc'], 'zlomky': ['zlomky'], 'sahel': ['sahel'], 'ryby': ['ryby'], 'anglictina-unit5': ['anglictina-unit5'], 'stehovani-narodu': ['stredovek', 'stehovani-narodu'], 'strunatci': ['strunatci'],
     'poznavacka-hmyzu': ['poznavacka-hmyzu'], 'poznavacka-bezobratlych': ['poznavacka-bezobratlych'], 'krecik-dzungarsky': ['krecik-dzungarsky'],
     'afrika': ['afrika'], 'evropa': ['evropa'], 'staroveky-rim': ['staroveky-rim'], 'literarni-zanry': ['literarni-zanry'] };
   const sv = document.getElementById('sv'), v = sv.querySelector('video'), bar = sv.querySelector('.pr i');
