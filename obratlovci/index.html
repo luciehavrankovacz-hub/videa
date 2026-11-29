@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Poznávačka ryb, obojživelníků a plazů</title>
+<style>
+  :root{--bg:#0c1a10;--panel:#16281a;--line:#2e4a32;--acc:#f2c14a;--ink:#f3eefa;--muted:#b8a9c8}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(ellipse at top,#1a3a22,var(--bg) 60%);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
+  header{text-align:center;margin-bottom:16px}
+  h1{font-size:clamp(28px,6vw,54px);margin:4px 0 0;color:var(--acc);letter-spacing:1px}
+  .sub{color:var(--muted);font-size:clamp(15px,2.4vw,19px)}
+  .icons{font-size:clamp(26px,5vw,40px);letter-spacing:8px}
+  .player{background:#000;border:3px solid var(--acc);border-radius:12px;overflow:hidden;box-shadow:0 10px 40px #000a}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+  .tip{color:var(--muted);text-align:center;margin:8px 0 0;font-size:15px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .box{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+  .box h2{margin:0 0 10px;color:var(--acc);font-size:22px}
+  .full{grid-column:1/-1}
+  .chap{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;font:inherit;font-size:17px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:8px 4px;cursor:pointer}
+  .chap:hover{background:#22402a}
+  .chap.now{background:#2a5034;color:#fff}
+  .chap b{color:var(--acc);min-width:56px;font-variant-numeric:tabular-nums}
+  .skup{margin:10px 0 4px;color:var(--acc);font-weight:800}
+  .druh{font-size:15px;padding:3px 0;border-bottom:1px solid var(--line)}
+  .druh b{color:#fff}
+  .druh span{color:var(--muted)}
+  footer{text-align:center;color:var(--muted);margin-top:28px;font-size:13px}
+  details summary{cursor:pointer;color:var(--acc);font-weight:bold}
+  details ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icons">🐟🐸🐍</div>
+    <h1>POZNÁVAČKA</h1>
+    <div class="sub">ryby · obojživelníci · plazi – 40 druhů se skutečnými fotkami · vždycky 5 vteřin na odpověď · profesor Zrníčko</div>
+  </header>
+
+  <div class="player"><video id="v" src="video/obratlovci.mp4" poster="miniatura.jpg" controls preload="metadata" playsinline></video></div>
+  <p class="tip">📱 Na mobilu otoč telefon na šířku · Zkus odpovědět dřív, než uběhne 5 vteřin! · 📝 Poznávačka 14. 12.</p>
+
+  <div class="grid">
+    <div class="box">
+      <h2>🎬 Kapitoly (klikni a video skočí)</h2>
+      <div id="chapters"></div>
+    </div>
+    <div class="box">
+      <h2>📋 Tahák – poznávací znaky</h2>
+      <div class="skup">🐟 Ryby</div>
+      <div class="druh"><b>Jeseter</b> <span>– Na těle má řady kostěných štítků a protáhlý rypec. Z jeho jiker je kaviár.</span></div>
+      <div class="druh"><b>Kapr obecný</b> <span>– Velké šupiny a na tlamě čtyři vousky. Chová se v rybnících, je to naše vánoční ryba.</span></div>
+      <div class="druh"><b>Lín obecný</b> <span>– Zelenozlaté tělo s drobnými šupinami a slizem. Na tlamě má dva krátké vousky.</span></div>
+      <div class="druh"><b>Karas obecný</b> <span>– Vysoké zlatavé tělo bez vousků. Vydrží i v bahnitých tůních.</span></div>
+      <div class="druh"><b>Pstruh obecný</b> <span>– Na bocích má černé a červené tečky. Žije ve studených horských potocích.</span></div>
+      <div class="druh"><b>Losos</b> <span>– Stříbrná mořská ryba. Do řek táhne proti proudu, aby se vytřel.</span></div>
+      <div class="druh"><b>Štika obecná</b> <span>– Protáhlé tělo a zobákovitá tlama plná zubů. Dravec, který číhá v rákosí.</span></div>
+      <div class="druh"><b>Okoun říční</b> <span>– Tmavé svislé pruhy, ostnitá hřbetní ploutev a červené břišní ploutve.</span></div>
+      <div class="druh"><b>Sumec velký</b> <span>– Největší naše sladkovodní ryba. Obrovská tlama a dlouhé vousy, kůže bez šupin.</span></div>
+      <div class="druh"><b>Úhoř říční</b> <span>– Hadovité tělo. Na tření putuje až do Sargasového moře.</span></div>
+      <div class="druh"><b>Treska</b> <span>– Mořská ryba s jedním vouskem na bradě a třemi hřbetními ploutvemi.</span></div>
+      <div class="druh"><b>Tuňák</b> <span>– Rychlý mořský plavec s tělem jako torpédo a srpovitou ocasní ploutví.</span></div>
+      <div class="druh"><b>Makrela</b> <span>– Mořská ryba s modrozelenými vlnkovanými pruhy na zádech.</span></div>
+      <div class="druh"><b>Latimerie podivná</b> <span>– Lalokoploutvá ryba, živoucí fosilie. Myslelo se, že dávno vyhynula.</span></div>
+      <div class="skup">🐸 Obojživelníci</div>
+      <div class="druh"><b>Čolek obecný</b> <span>– Malý mlok. Samec má na jaře na hřbetě zvlněný hřeben a skvrnité břicho.</span></div>
+      <div class="druh"><b>Čolek horský</b> <span>– Modrošedá záda a oranžové břicho bez skvrn. Žije v horských tůních.</span></div>
+      <div class="druh"><b>Mlok skvrnitý</b> <span>– Černý se žlutými skvrnami. Barvy varují, že je jedovatý.</span></div>
+      <div class="druh"><b>Macarát jeskynní</b> <span>– Bledý jeskynní obojživelník bez očí. Na hlavě má červené vnější žábry.</span></div>
+      <div class="druh"><b>Ropucha obecná</b> <span>– Hnědá bradavičnatá kůže a velké jedové žlázy za očima. Leze, neskáče.</span></div>
+      <div class="druh"><b>Ropucha zelená</b> <span>– Světlá kůže se zelenými skvrnami. Žije i ve městech.</span></div>
+      <div class="druh"><b>Rosnička zelená</b> <span>– Malá jasně zelená žabka s přilnavými terčíky na prstech. Šplhá po rostlinách.</span></div>
+      <div class="druh"><b>Blatnice skvrnitá</b> <span>– Svislé zornice a na zadních nohou ostruhy, kterými se zahrabává do písku.</span></div>
+      <div class="druh"><b>Kuňka obecná</b> <span>– Tmavý hřbet a pestré oranžovočerné břicho. Když se jí něco nelíbí, ukáže ho.</span></div>
+      <div class="druh"><b>Skokan hnědý</b> <span>– Hnědá žába s tmavou skvrnou za okem. Dlouhé nohy, skvěle skáče.</span></div>
+      <div class="skup">🦎 Plazi</div>
+      <div class="druh"><b>Želva žlutohnědá</b> <span>– Sladkovodní želva se žlutými pruhy na krku a žlutou skvrnou za okem.</span></div>
+      <div class="druh"><b>Želva bahenní</b> <span>– Jediná naše původní želva. Tmavý krunýř s drobnými žlutými tečkami.</span></div>
+      <div class="druh"><b>Želva nádherná</b> <span>– Za okem má výraznou červenou skvrnu. Často se chová v akváriích.</span></div>
+      <div class="druh"><b>Kareta obecná</b> <span>– Mořská želva s velkou hlavou a nohama přeměněnýma v ploutve.</span></div>
+      <div class="druh"><b>Ještěrka zelená</b> <span>– Velká jasně zelená ještěrka. Samec má na jaře modré hrdlo.</span></div>
+      <div class="druh"><b>Ještěrka obecná</b> <span>– Hnědá ještěrka se skvrnami. Samci jsou na jaře zelení po bocích.</span></div>
+      <div class="druh"><b>Slepýš křehký</b> <span>– Beznohý ještěr, ne had. Má víčka a ocas se mu snadno ulomí.</span></div>
+      <div class="druh"><b>Gekon</b> <span>– Na prstech má lamely, díky kterým leze i po skle a po stropě.</span></div>
+      <div class="druh"><b>Chameleon</b> <span>– Mění barvu, oči se mu otáčí každé zvlášť a loví vystřeleným jazykem.</span></div>
+      <div class="druh"><b>Varan</b> <span>– Velký ještěr s dlouhým krkem a rozeklaným jazykem. Varan komodský je největší ještěr.</span></div>
+      <div class="druh"><b>Užovka obojková</b> <span>– Na hlavě má dvě žluté půlměsíčité skvrny. Je nejedovatá a ráda plave.</span></div>
+      <div class="druh"><b>Zmije obecná</b> <span>– Klikatá tmavá čára na zádech a svislé zornice. Jediný náš jedovatý had.</span></div>
+      <div class="druh"><b>Kobra</b> <span>– Jedovatý had. Když se bojí, roztáhne na krku kápi.</span></div>
+      <div class="druh"><b>Chřestýš</b> <span>– Jedovatý had z Ameriky. Na konci ocasu má chřestidlo.</span></div>
+      <div class="druh"><b>Krokodýl</b> <span>– Velký dravý plaz. Když zavře tlamu, je mu vidět čtvrtý zub dolní čelisti.</span></div>
+      <div class="druh"><b>Gaviál</b> <span>– Velmi dlouhá a úzká tlama plná drobných zubů. Loví ryby v indických řekách.</span></div>
+    </div>
+
+    <div class="box full" id="kredbox">
+      <details>
+        <summary>📸 Odkud jsou fotky (volné licence)</summary>
+        <ul id="kredity"></ul>
+      </details>
+    </div>
+  </div>
+  <footer>Video vyrobil 🔱 NEPTUN PRO (s pomocí AI Claude). Fotky: Wikimedia Commons a Openverse (volné licence).</footer>
+</div>
+<script>
+const CHAPTERS = [[0, "Úvod – jak to bude probíhat"], [60, "1. Ryby (14 druhů)"], [286, "2. Obojživelníci (10 druhů)"], [456, "3. Plazi (16 druhů)"]];
+const KREDITY = ["Acipenser ruthenus Prague Vltava 1.jpg - Karelj (Public domain)","Cyprinus carpio 2008 G1 - George Chernilevsky (CC BY-SA 3.0)","Tinca tinca Prague Vltava 2.jpg - Karelj (Public domain)","Cyprinidae Carassius carassius 1.jpg - NasserHalaweh (CC BY-SA 4.0)","Brown trout - Zouavman Le Zouave (CC BY-SA 3.0)","Salmo salar-Atlantic Salmon-Atlanterhavsparken Norway (cropped) - Hans-Petter Fjeld (CC BY-SA 2.5)","Esox Lucius - Georg Mittenecker (CC BY-SA 2.5)","Perche commune perca fluviatilis Alfort.jpg - Jebulon (CC0)","Silurus glanis from the Dnieper River.jpg - Nikkolo at Ukrainian Wikipedia (CC BY-SA 1.0)","Anguille d'Europe (Anguilla anguilla) (Ifremer 00673-78548).jpg - Damien Delaunay (CC BY 4.0)","Atlantic Cod, Atlantischer Kabeljau (Gadus morhua).jpg - Wilhelm Thomas Fiege (CC BY-SA 4.0)","Banc de thons albacores (Thunnus albacares) (Ifremer 00568-68027 - 25199) - Marc Taquet (CC BY 4.0)","Scomber scombrus 1 - 2011.02.04 - DenesFeri (CC BY-SA 4.0)","Latimeria chalumnae replica - This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0 (CC BY-SA 3.0)","Teichmolch-triturus-vulgaris.jpg - Holger Krisp (CC BY 3.0)","Alpine Newt (Ichthyosaura alpestris) hibernating in dead wood (13537518605) - Bernard DUPONT from FRANCE (CC BY-SA 2.0)","Feuersalamander-salamandra-salamandra - Holger Krisp (CC BY 3.0)","Olm (Proteus anguinus) in Moulis, Ariege (Laboratoire souterraine, CNRS) (33755905584).jpg - Javier Ábalos Alvarez from Madrid, España (CC BY-SA 2.0)","Bufo bufo couple during migration(2005) - Janekpfeifer at de.wikipedia (CC BY-SA 3.0)","Bufo-viridis-sardinia.jpg - Holger Krisp (CC BY 3.0)","Hyla arborea, juv 2 - Christian Fischer (CC BY-SA 3.0)","Pelobates fuscus - Knoblauchkröte frontal.jpg - 5snake5 (CC BY-SA 4.0)","Benny Trapp Bombina bombina Rotbauchunke - Benny Trapp (CC BY-SA 3.0)","European Common Frog Rana temporaria - Richard Bartz, Munich aka Makro Freak Image:MFB.jpg (CC BY-SA 2.5)","Yellow Bellied Slider Basking.jpg - Joe Ravi (CC BY-SA 3.0)","Emys orbicularis by Christian Ursilva - Christian Ursilva from København, Danmark (CC BY-SA 4.0)","Trachemys scripta elegans partially submerged - Grendelkhan (CC BY-SA 4.0)","Loggerhead Sea Turtle (Caretta caretta) 2 - Brian Gratwicke (CC BY 2.0)","Lacerta viridis - couple 01 - Uoaei1 (CC BY-SA 3.0)","Lacerta agilis male 2 - Christoph Caina (CC BY 3.0)","Anguis fragilis (curled up) - Hans Hillewaert (CC BY-SA 4.0)","Madagascar giant day gecko (Phelsuma grandis) Nosy Komba - Charles J. Sharp (CC BY-SA 4.0)","Chamaeleo calyptratus 01 - H. Zell (CC BY-SA 3.0)","Komodo dragon (Varanus komodoensis) - Charles J. Sharp (CC BY-SA 4.0)","Natrix natrix persa3 - No machine-readable author provided. Fafner assumed (based on copyright claims). (CC BY-SA 3.0)","Benny Trapp Vipera berus - Benny Trapp (CC BY 3.0)","Naja-naja-kobra-kopf - Holger Krisp (CC BY 3.0)","Crotalus atrox (2) - Clinton & Charles Robertson from Del Rio, Texas & San Marcos, TX, USA (CC BY 2.0)","Nile Crocodile (Crocodylus niloticus) basking on a sandbank ... (52797262543).jpg - Bernard DUPONT from FRANCE (CC BY-SA 2.0)","Gavialis gangeticus (Gharial, Gavial) - User Greverod on sv.wikipedia (CC BY-SA 3.0)"];
+const v = document.getElementById('v');
+const zvukZap = () => { v.muted = false; v.defaultMuted = false; v.removeAttribute('muted'); if (v.volume < 0.05) v.volume = 1; };
+zvukZap(); v.addEventListener('loadedmetadata', zvukZap); v.addEventListener('play', zvukZap);
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+const box = document.getElementById('chapters');
+CHAPTERS.forEach(([t, name]) => {
+  const b = document.createElement('button'); b.className = 'chap'; b.dataset.t = t;
+  b.innerHTML = '<b>' + fmt(t) + '</b><span></span>'; b.children[1].textContent = name;
+  b.onclick = () => { const go = () => { zvukZap(); v.currentTime = t; v.play().catch(() => {}); }; if (v.readyState >= 1) go(); else { v.addEventListener('loadedmetadata', go, { once: true }); v.load(); } v.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  box.appendChild(b);
+});
+v.addEventListener('timeupdate', () => { let cur = null; document.querySelectorAll('.chap').forEach(b => { b.classList.remove('now'); if (+b.dataset.t <= v.currentTime) cur = b; }); if (cur) cur.classList.add('now'); });
+if (!KREDITY.length) document.getElementById('kredbox').remove();
+else { const ul = document.getElementById('kredity'); KREDITY.forEach(k => { const li = document.createElement('li'); li.textContent = k; ul.appendChild(li); }); }
+</script>
+<script src="/videa/prehravac.js"></script>
+</body>
+</html>

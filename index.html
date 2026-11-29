@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs" data-verze="48">
+<html lang="cs" data-verze="49">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -103,6 +103,14 @@
 
   <div id="testy"></div>
   <h2 class="sekce" id="vse-nadpis">🎬 Všechna videa</h2>
+
+  <a class="card" data-test="2026-12-14" style="border-color:#4ac06a" href="https://luciehavrankovacz-hub.github.io/videa/obratlovci/">
+    <div class="em">🐸</div>
+    <div class="tx"><p class="tt">Poznávačka – ryby, obojživelníci, plazi</p>
+      <div class="ds">40 druhů se skutečnými fotkami: od jesetera a štiky přes mloky a ropuchy až po zmiji, chameleona a gaviála · 5 vteřin na odpověď</div>
+      <div class="meta">12 minut · průvodce profesor Zrníčko · NEPTUN PRO</div></div>
+    <div class="go" style="background:#4ac06a">PUSTIT</div>
+  </a>
 
   <a class="card" data-test="2026-12-04" style="border-color:#5a8ad0" href="https://luciehavrankovacz-hub.github.io/videa/franska/">
     <div class="em">👑</div>
@@ -319,7 +327,7 @@
 <script>
 // Shorty: ke každému videu vpravo svislý náhled jeho Shortu (shorts/<klic>.mp4 + .jpg), přehraje se přímo tady
 (function () {
-  const SHORTY = { 'franska': ['franska'], 'afrika-jih': ['afrika-jih'], 'slova': ['slova'], 'byzanc': ['byzanc'], 'zlomky': ['zlomky'], 'sahel': ['sahel'], 'ryby': ['ryby'], 'anglictina-unit5': ['anglictina-unit5'], 'stehovani-narodu': ['stredovek', 'stehovani-narodu'], 'strunatci': ['strunatci'],
+  const SHORTY = { 'obratlovci': ['obratlovci'], 'franska': ['franska'], 'afrika-jih': ['afrika-jih'], 'slova': ['slova'], 'byzanc': ['byzanc'], 'zlomky': ['zlomky'], 'sahel': ['sahel'], 'ryby': ['ryby'], 'anglictina-unit5': ['anglictina-unit5'], 'stehovani-narodu': ['stredovek', 'stehovani-narodu'], 'strunatci': ['strunatci'],
     'poznavacka-hmyzu': ['poznavacka-hmyzu'], 'poznavacka-bezobratlych': ['poznavacka-bezobratlych'], 'krecik-dzungarsky': ['krecik-dzungarsky'],
     'afrika': ['afrika'], 'evropa': ['evropa'], 'staroveky-rim': ['staroveky-rim'], 'literarni-zanry': ['literarni-zanry'] };
   const sv = document.getElementById('sv'), v = sv.querySelector('video'), bar = sv.querySelector('.pr i');
