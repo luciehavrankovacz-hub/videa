@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs" data-verze="49">
+<html lang="cs" data-verze="50">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -103,6 +103,14 @@
 
   <div id="testy"></div>
   <h2 class="sekce" id="vse-nadpis">🎬 Všechna videa</h2>
+
+  <a class="card" style="border-color:#c0503a" href="https://luciehavrankovacz-hub.github.io/videa/karel-hus/">
+    <div class="em">👑</div>
+    <div class="tx"><p class="tt">Zlatý věk a husitská bouře</p>
+      <div class="ds">Karel IV. a Země Koruny české, Karlův most a univerzita, Václav IV., mistr Jan Hus a Kostnice 1415, defenestrace, Žižka a vozová hradba, Lipany 1434 + kvíz 12 otázek</div>
+      <div class="meta">21 minut · průvodce Marcus · NEPTUN PRO</div></div>
+    <div class="go" style="background:#c0503a">PUSTIT</div>
+  </a>
 
   <a class="card" data-test="2026-12-14" style="border-color:#4ac06a" href="https://luciehavrankovacz-hub.github.io/videa/obratlovci/">
     <div class="em">🐸</div>
@@ -327,7 +335,7 @@
 <script>
 // Shorty: ke každému videu vpravo svislý náhled jeho Shortu (shorts/<klic>.mp4 + .jpg), přehraje se přímo tady
 (function () {
-  const SHORTY = { 'obratlovci': ['obratlovci'], 'franska': ['franska'], 'afrika-jih': ['afrika-jih'], 'slova': ['slova'], 'byzanc': ['byzanc'], 'zlomky': ['zlomky'], 'sahel': ['sahel'], 'ryby': ['ryby'], 'anglictina-unit5': ['anglictina-unit5'], 'stehovani-narodu': ['stredovek', 'stehovani-narodu'], 'strunatci': ['strunatci'],
+  const SHORTY = { 'karel-hus': ['karel-hus'], 'obratlovci': ['obratlovci'], 'franska': ['franska'], 'afrika-jih': ['afrika-jih'], 'slova': ['slova'], 'byzanc': ['byzanc'], 'zlomky': ['zlomky'], 'sahel': ['sahel'], 'ryby': ['ryby'], 'anglictina-unit5': ['anglictina-unit5'], 'stehovani-narodu': ['stredovek', 'stehovani-narodu'], 'strunatci': ['strunatci'],
     'poznavacka-hmyzu': ['poznavacka-hmyzu'], 'poznavacka-bezobratlych': ['poznavacka-bezobratlych'], 'krecik-dzungarsky': ['krecik-dzungarsky'],
     'afrika': ['afrika'], 'evropa': ['evropa'], 'staroveky-rim': ['staroveky-rim'], 'literarni-zanry': ['literarni-zanry'] };
   const sv = document.getElementById('sv'), v = sv.querySelector('video'), bar = sv.querySelector('.pr i');

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Zlatý věk a husitská bouře</title>
+<style>
+  :root{--bg:#0e1424;--panel:#1a2238;--line:#33406a;--acc:#f2c14a;--ink:#f3eefa;--muted:#b8a9c8}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(ellipse at top,#1e2e5a,var(--bg) 60%);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
+  header{text-align:center;margin-bottom:16px}
+  h1{font-size:clamp(28px,6vw,54px);margin:4px 0 0;color:var(--acc);letter-spacing:1px}
+  .sub{color:var(--muted);font-size:clamp(15px,2.4vw,19px)}
+  .icons{font-size:clamp(26px,5vw,40px);letter-spacing:8px}
+  .player{background:#000;border:3px solid var(--acc);border-radius:12px;overflow:hidden;box-shadow:0 10px 40px #000a}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+  .tip{color:var(--muted);text-align:center;margin:8px 0 0;font-size:15px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .box{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+  .box h2{margin:0 0 10px;color:var(--acc);font-size:22px}
+  .full{grid-column:1/-1}
+  .chap{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;font:inherit;font-size:17px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:8px 4px;cursor:pointer}
+  .chap:hover{background:#26345a}
+  .chap.now{background:#2e4470;color:#fff}
+  .chap b{color:var(--acc);min-width:56px;font-variant-numeric:tabular-nums}
+  .skup{margin:10px 0 4px;color:var(--acc);font-weight:800}
+  .druh{font-size:15px;padding:3px 0;border-bottom:1px solid var(--line)}
+  .druh b{color:#fff}
+  .druh span{color:var(--muted)}
+  footer{text-align:center;color:var(--muted);margin-top:28px;font-size:13px}
+  details summary{cursor:pointer;color:var(--acc);font-weight:bold}
+  details ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icons">👑🔥⚔️</div>
+    <h1>ZLATÝ VĚK A HUSITSKÁ BOUŘE</h1>
+    <div class="sub">Karel IV., Václav IV., mistr Jan Hus a husité s Marcusem · Země Koruny české, Karlův most, univerzita, Kostnice 1415, defenestrace, Žižka a vozová hradba, Lipany · kvíz 12 otázek · 21 minut</div>
+  </header>
+
+  <div class="player"><video id="v" src="video/karel-hus.mp4" poster="miniatura.jpg" controls preload="metadata" playsinline></video></div>
+  <p class="tip">📱 Na mobilu otoč telefon na šířku a dej celou obrazovku ⛶ · V kvízu zastav video a zkus odpovědět dřív, než uběhne 5 vteřin!</p>
+
+  <div class="grid">
+    <div class="box">
+      <h2>🎬 Kapitoly (klikni a video skočí)</h2>
+      <div id="chapters"></div>
+    </div>
+    <div class="box">
+      <h2>📋 Tahák</h2>
+      <div class="skup">Karel IV. (1316–1378)</div>
+      <div class="druh"><b>1316</b> <span>– narodil se v Praze jako <b>Václav</b>; otec <b>Jan Lucemburský</b>, matka <b>Eliška Přemyslovna</b>.</span></div>
+      <div class="druh"><b>Paříž</b> <span>– vychován na francouzském dvoře, při biřmování jméno Karel; uměl 5 jazyků.</span></div>
+      <div class="druh"><b>1346</b> <span>– bitva u Kresčaku (padl slepý král Jan), Karel římským i českým králem.</span></div>
+      <div class="druh"><b>1347</b> <span>– korunovace, <b>Svatováclavská koruna</b>.</span></div>
+      <div class="druh"><b>1355</b> <span>– v Římě korunován císařem · <b>1356 Zlatá bula</b> – krále volí 7 kurfiřtů.</span></div>
+      <div class="druh"><b>Země Koruny české</b> <span>– Čechy, Morava, Slezsko, Horní a Dolní Lužice.</span></div>
+      <div class="druh"><b>1344</b> <span>– pražské arcibiskupství · katedrála sv. Víta (Matyáš z Arrasu, Petr Parléř).</span></div>
+      <div class="druh"><b>1348</b> <span>– <b>Univerzita Karlova</b> (první ve střední Evropě) a <b>Nové Město pražské</b>.</span></div>
+      <div class="druh"><b>1357</b> <span>– Karlův most (Petr Parléř) · hrad Karlštejn · Hladová zeď · „Otec vlasti“.</span></div>
+      <div class="skup">Václav IV. a krize církve</div>
+      <div class="druh"><b>Václav IV.</b> <span>– slabý král, spory se šlechtou i církví, 1393 Jan z Pomuku svržen z mostu.</span></div>
+      <div class="druh"><b>1409 Kutnohorský dekret</b> <span>– Češi 3 hlasy, cizinci 1 → Němci odešli, rektorem Hus.</span></div>
+      <div class="druh"><b>Církev</b> <span>– bohatá, svatokupectví (simonie), od 1378 dva (později tři) papežové, <b>odpustky</b> = odpuštění trestu za peníze.</span></div>
+      <div class="skup">Jan Hus (asi 1370–1415)</div>
+      <div class="druh"><b>Betlémská kaple</b> <span>– od 1402 kázal česky; inspirace John Wycliffe; kritizoval bohatství církve a odpustky.</span></div>
+      <div class="druh"><b>1412</b> <span>– klatba a interdikt → odešel na Kozí hrádek, psal česky (háčky a čárky).</span></div>
+      <div class="druh"><b>6. 7. 1415</b> <span>– upálen v <b>Kostnici</b> (koncil), i když měl glejt od Zikmunda · symbol <b>kalich</b> = přijímání pod obojí.</span></div>
+      <div class="skup">Husité</div>
+      <div class="druh"><b>30. 7. 1419</b> <span>– 1. pražská defenestrace (Jan Želivský), pak smrt Václava IV.</span></div>
+      <div class="druh"><b>Čtyři artikuly pražské</b> <span>– svobodné kázání, přijímání pod obojí, chudá církev, tresty za hříchy.</span></div>
+      <div class="druh"><b>Jan Žižka</b> <span>– Tábor 1420, <b>vozová hradba</b>, Vítkov 1420, † 1424; zbraně cep, sudlice, píšťala → pistole, houfnice → haubice.</span></div>
+      <div class="druh"><b>5 křížových výprav</b> <span>– všechny odraženy, 1431 Domažlice · Prokop Holý a spanilé jízdy.</span></div>
+      <div class="druh"><b>1434 Lipany</b> <span>– umírnění husité + katolíci porazili radikály · <b>1436 Basilejská kompaktáta</b>.</span></div>
+    </div>
+
+    <div class="box full" id="kredbox">
+      <details>
+        <summary>📸 Odkud jsou obrázky (volné licence)</summary>
+        <ul id="kredity"></ul>
+      </details>
+    </div>
+  </div>
+  <footer>Video vyrobil 🔱 NEPTUN PRO (s pomocí AI Claude). Kresby, mapy, hudba i hlas jsou vytvořené počítačem.</footer>
+</div>
+<script>
+const CHAPTERS = [[0, "Úvod – co se naučíme"], [53, "1. Karel (chlapec jménem Václav)"], [142, "2. Král a císař (nejmocnější muž Evropy)"], [251, "3. Praha Karla IV. (stavby, které stojí dodnes)"], [395, "4. Václav IV. (král, který neměl štěstí)"], [463, "5. Krize církve (dva papežové a odpustky)"], [539, "6. Jan Hus (kazatel z Betlémské kaple)"], [639, "7. Kostnice (glejt a hranice)"], [749, "8. Husité (z okna do války)"], [866, "9. Bitvy (proti celé Evropě)"], [943, "10. Konec bouře (Lipany a smír)"], [1021, "11. Kvíz (12 otázek)"]];
+const KREDITY = ["559 Palais des Papes, Avignon, France - tango- (CC0)","Prague castle panorama - Estec sarl., Les hôtels pas chers a Prague (CC BY 3.0)","File:Anonym - Votive Painting of Archbishop Jan Očko of Vlašim - Google Art Project.jpg - Circle of Theodoric of Prague (Public domain)","Karlštejn Castle, Czech Republic - Ввласенко (CC BY-SA 3.0)","PCZ827 23 Praha D St Vitus Cathedral interior Nave 2 3D - VasuVR (CC BY-SA 4.0)","DHM - Verbrennung Hus - Wolfgang Sauber (CC BY-SA 3.0)","Crown of Saint Wenceslas - Yair Haklai (CC BY-SA 4.0)","Konzilgebäude Konstanz (Jan 2012) - Stefan-Xp (CC BY-SA 3.0)","Busta Petr Parléř - Packare (CC0)","John Wycliffe portrait - Thomas Kirkby (CC BY-SA 4.0)","Busta Karel IV.jpg - Packare (CC0)","Bust of John the Blind (died 1346), Count of Luxembourg, King of Bohemia, St Vitus Cathedral, Prague.jpg - Packare (CC0)","Battle of crecy froissart.jpg - Loyset Liédet (Public domain)","Smrt krále Jana Lucemburského v bitvě u Kresčaku (Česko-moravská kronika, 1868).png - Josef Scheiwl (Public domain)","Wenzelsbibel 12 – Václav IV – cr.jpg - neznámý autor (Public domain)","Vaclav IV.jpg - Pajast (Public domain)","Jan Hus, portrait.jpg - neznámý autor (Public domain)","Jan Hus, Herrnhut Archives.jpg - neznámý autor (Public domain)","Jan Hus Statue, Old Town Square.jpg - Tadeáš Gregor (CC BY-SA 4.0)","Bethlehem Chapel front adjusted.jpg - Bkwillwm (CC BY-SA 4.0)","Pisanello 024.jpg - Formerly attributed to Pisanello (Public domain)","Spiezer Chronik Jan Hus 1485.jpg - neznámý autor (Public domain)","Jan Hus at the Stake.jpg - Janíček Zmilelý z Písku (Public domain)","Adolf Liebscher - První pražská defenestrace, 1419 (Historie českého národa v obrazech, obr. 037) retouched.jpg - Adolf Liebscher (Public domain)","Jan Zizka Vitkov.jpg - Petr Kadlec (CC BY-SA 3.0 cz)","Jan Žižka statue by Bohumil Kafka at Vítkov Hill (Prague) 12.jpg - Skot (CC BY-SA 4.0)","Husité - Jenský kodex.jpg - neznámý autor (Public domain)","Kozi Hradek 2005-1.jpg - Rudolf Kukačka=Táborák (Public domain)","Husinec Jans home.jpg - StaraBlazkova (CC BY-SA 3.0)","Hussite flag.svg - ThecentreCZ (CC BY-SA 4.0)","Husitsky bojovy vuz replika.jpg - Ludek (CC BY-SA 3.0)","Hussitenfuehrer Johann Ziska Schlacht auf dem Witkowberg 1420 Darst 19 Jahrh.jpg - neznámý autor (Public domain)","Josef Mathauser - Bitva u Lipan roku 1434 (Historie českého národa v obrazech, obr. 057) retouched.jpg - Josef Mathauser (Public domain)","Battle of Lipany memorial.jpg - Photo by Miaow Miaow (Public domain)","Goldene Bulle - Komplettansicht.JPG - Karl IV. (Public domain)","Karlštejn 3.jpg - Karelj (Public domain)","Praha Charles Bridge St. John of Nepomuk 01.jpg - Uoaei1 (CC BY-SA 4.0)","Les Très Riches Heures du duc de Berry juin.jpg - Limbourg brothers / Barthélemy d'Eyck / Jean Colombe (Public domain)","Busta Alzbeta Pomoranska.jpg - Packare (CC0)","Busta Eliška Přemyslovna.jpg - Packare (CC0)","Charles IV-John Ocko votive picture-fragment.jpg - Circle of Theodoric of Prague (Public domain)","Story of Bohemia, Charles IV founding the University of Prague.jpg - Adolf Liebscher (Public domain)","Charles Bridge on a sunny day in autumn.JPG - Decoy23 (CC BY-SA 3.0)","Prague Charles Bridge Tower-01.jpg - Radler59 (talk) (CC BY-SA 4.0)","Charles University, Prague.jpg - Slyronit (CC BY-SA 4.0)","Adolf Liebscher - Křižáci u Domažlic utíkají před blížícími se husity (Obrázkové dějiny národa českého, 1893) retouched.jpg - Adolf Liebscher (Public domain)","Josef Mathauser - Bitva u Domažlic 14. srpna roku 1431 (Historie českého národa v obrazech, obr. 054) retouched.jpg - Josef Mathauser (Public domain)","Prokop Holý (Procopius Rasus) (cropped).jpg - neznámý autor (Public domain)","Antithesis Christi et Antichristi (Jenský kodex), 4490-110814-0069r.jpg - Janíček Zmilelý z Písku (?) (Public domain)","Dekret kutnohorský.jpg - neznámý autor (Public domain)","Auszug aus Prag 1409.jpg - neznámý autor (Public domain)","Praha Petrin Hladova zed.jpg - neznámý autor (CC BY-SA 2.5)","Western schism.jpg - ignote (Public domain)","New Town Hall Prague September2016-1.jpg - Alvesgaspar (CC BY-SA 4.0)","Praha-Vitkov-NationalMonument-Johann Ziska-Horse-41.jpg - Asurnipal (CC BY-SA 4.0)","Praha, Karlovo náměstí, prostranství.jpg - Wikimedia Commons (CC BY-SA 4.0)","West facade of St. Vitus Cathedral, Prague, Czechia, January 2026.jpg - Nurken (CC BY-SA 4.0)","Tábor náměstí 1.jpg - VitVit (CC BY-SA 4.0)"];
+const v = document.getElementById('v');
+const zvukZap = () => { v.muted = false; v.defaultMuted = false; v.removeAttribute('muted'); if (v.volume < 0.05) v.volume = 1; };
+zvukZap(); v.addEventListener('loadedmetadata', zvukZap); v.addEventListener('play', zvukZap);
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+const box = document.getElementById('chapters');
+CHAPTERS.forEach(([t, name]) => {
+  const b = document.createElement('button'); b.className = 'chap'; b.dataset.t = t;
+  b.innerHTML = '<b>' + fmt(t) + '</b><span></span>'; b.children[1].textContent = name;
+  b.onclick = () => { const go = () => { zvukZap(); v.currentTime = t; v.play().catch(() => {}); }; if (v.readyState >= 1) go(); else { v.addEventListener('loadedmetadata', go, { once: true }); v.load(); } v.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  box.appendChild(b);
+});
+v.addEventListener('timeupdate', () => { let cur = null; document.querySelectorAll('.chap').forEach(b => { b.classList.remove('now'); if (+b.dataset.t <= v.currentTime) cur = b; }); if (cur) cur.classList.add('now'); });
+if (!KREDITY.length) document.getElementById('kredbox').remove();
+else { const ul = document.getElementById('kredity'); KREDITY.forEach(k => { const li = document.createElement('li'); li.textContent = k; ul.appendChild(li); }); }
+</script>
+<script src="/videa/prehravac.js"></script>
+</body>
+</html>
