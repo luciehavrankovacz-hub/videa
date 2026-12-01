@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Amerika – road trip</title>
+<style>
+  :root{--bg:#0e1424;--panel:#1a2238;--line:#33406a;--acc:#f2c14a;--ink:#f3eefa;--muted:#b8a9c8}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(ellipse at top,#1e2e5a,var(--bg) 60%);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
+  header{text-align:center;margin-bottom:16px}
+  h1{font-size:clamp(28px,6vw,54px);margin:4px 0 0;color:var(--acc);letter-spacing:1px}
+  .sub{color:var(--muted);font-size:clamp(15px,2.4vw,19px)}
+  .icons{font-size:clamp(26px,5vw,40px);letter-spacing:8px}
+  .player{background:#000;border:3px solid var(--acc);border-radius:12px;overflow:hidden;box-shadow:0 10px 40px #000a}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+  .tip{color:var(--muted);text-align:center;margin:8px 0 0;font-size:15px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .box{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+  .box h2{margin:0 0 10px;color:var(--acc);font-size:22px}
+  .full{grid-column:1/-1}
+  .chap{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;font:inherit;font-size:17px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:8px 4px;cursor:pointer}
+  .chap:hover{background:#26345a}
+  .chap.now{background:#2e4470;color:#fff}
+  .chap b{color:var(--acc);min-width:56px;font-variant-numeric:tabular-nums}
+  .skup{margin:10px 0 4px;color:var(--acc);font-weight:800}
+  .druh{font-size:15px;padding:3px 0;border-bottom:1px solid var(--line)}
+  .druh b{color:#fff}
+  .druh span{color:var(--muted)}
+  footer{text-align:center;color:var(--muted);margin-top:28px;font-size:13px}
+  details summary{cursor:pointer;color:var(--acc);font-weight:bold}
+  details ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icons">🚐🌎🏔️</div>
+    <h1>AMERIKA – ROAD TRIP</h1>
+    <div class="sub">Kapitán Glóbus jede Glóbusmobilem z Aljašky až do Ohňové země · všech 74 pojmů ze sešitu (ostrovy, poloostrovy, moře, průlivy, zálivy, hory, nížiny, pouště, řeky, jezera) + světové rekordy · kvíz 12 otázek · 23 minut</div>
+  </header>
+
+  <div class="player"><video id="v" src="video/amerika.mp4" poster="miniatura.jpg" controls preload="metadata" playsinline></video></div>
+  <p class="tip">📱 Na mobilu otoč telefon na šířku a dej celou obrazovku ⛶ · Procvičuj i na mapě: <a href="https://luciehavrankovacz-hub.github.io/videa/amerika-povrch/" style="color:#f2c14a">🎮 hra Amerika – povrch</a></p>
+
+  <div class="grid">
+    <div class="box">
+      <h2>🎬 Kapitoly (klikni a video skočí)</h2>
+      <div id="chapters"></div>
+    </div>
+    <div class="box">
+      <h2>📋 Tahák – pojmy ze sešitu</h2>
+      <div class="skup">Ostrovy</div>
+      <div class="druh"><span>Baffinův ostrov, Aleuty, Newfoundland, Bermudy, Bahamy, <b>Grónsko</b> (největší ostrov světa), <b>Velké Antily</b> (Kuba, Hispaniola, Portoriko, Jamajka), <b>Malé Antily</b> (Barbados), Galapágy, Falklandy (Malvíny), Ohňová země</span></div>
+      <div class="skup">Poloostrovy</div>
+      <div class="druh"><span>Florida, Kalifornský, Aljašský, Labrador, Yucatán</span></div>
+      <div class="skup">Moře, průlivy, zálivy</div>
+      <div class="druh"><b>Moře</b> <span>– Karibské, <b>Sargasové</b> (bez pobřeží), Beringovo, Labradorské, Beaufortovo, Baffinovo</span></div>
+      <div class="druh"><b>Průlivy</b> <span>– Floridský, Yucatánský, Magalhaesův, Drakeův, <b>Beringův</b> (Amerika × Asie) · <b>Panamský průplav</b></span></div>
+      <div class="druh"><b>Zálivy</b> <span>– Mexický, Kalifornský, Aljašský, Hudsonův, sv. Vavřince, La Plata</span></div>
+      <div class="skup">Povrch</div>
+      <div class="druh"><b>Pohoří</b> <span>– Kordillery (<b>Denali</b> 6 190 m), Skalnaté hory, Sierra Nevada, Apalačské pohoří, <b>Andy</b> (<b>Aconcagua</b> 6 961 m)</span></div>
+      <div class="druh"><b>Sopky</b> <span>– Popocatépetl, Chimborazo</span></div>
+      <div class="druh"><b>Vysočiny</b> <span>– Brazilská, Guyanská (Andělské vodopády 979 m)</span></div>
+      <div class="druh"><b>Nížiny</b> <span>– Amazonská, Laplatská, Mississippská, Arktická, Pobřežní (Atlantská)</span></div>
+      <div class="druh"><b>Pouště</b> <span>– Mohavská (Údolí smrti), <b>Atacama</b> (nejsušší)</span></div>
+      <div class="skup">Vodstvo</div>
+      <div class="druh"><b>Řeky</b> <span>– Amazonka, Orinoko, Rio Grande, Mississippi, Missouri, řeka sv. Vavřince, Yukon, Mackenzie, Colorado, Paraná</span></div>
+      <div class="druh"><b>Jezera</b> <span>– Hořejší, Michiganské, Huronské, Erijské, Ontario („Honza Má Hrozně Elegantní Oblek“), Titicaca, Poopó</span></div>
+    </div>
+
+    <div class="box full" id="kredbox">
+      <details>
+        <summary>📸 Odkud jsou fotky (volné licence)</summary>
+        <ul id="kredity"></ul>
+      </details>
+    </div>
+  </div>
+  <footer>Video vyrobil 🔱 NEPTUN PRO (s pomocí AI Claude). Kresby, mapy, hudba i hlas jsou vytvořené počítačem.</footer>
+</div>
+<script>
+const CHAPTERS = [[0, "Úvod – co se naučíme"], [94, "1. Aljaška (led, sopky a nejvyšší hora)"], [248, "2. Kanada (zátoky, ledovce a největší ostrov)"], [363, "3. Velká jezera (sladké moře)"], [447, "4. Východ USA (staré hory a teplé moře)"], [553, "5. Západ USA (řeky, kaňony a poušť)"], [680, "6. Mexiko (sopky, Mayové a dinosauři)"], [737, "7. Karibik (Antily a piráti)"], [801, "8. Panama (průplav a džungle)"], [849, "9. Amazonie (vodopády a nejvodnatější řeka)"], [910, "10. Andy (nejdelší hory světa)"], [1031, "11. Jih (pampy, průlivy a konec světa)"], [1163, "12. Kvíz (12 otázek)"]];
+const KREDITY = ["Aconcagua Mountain from the south - Dropus (CC BY-SA 4.0)","Hubbard Glacier Calving - kylewest (CC BY 2.0)","ALMA Antennas on Chajnantor - Iztok Bončina/ESO (CC BY 4.0)","Amazon 11 - CIAT International Center for Tropical Agriculture (CC BY-SA 2.0)","Baffin Island Northeast Coast 1997-08-07 - Ansgar Walk (CC BY-SA 2.5)","Aerial Drone View of Pier at Deerfield Beach - *Jonathan Connolly (CC BY 2.0)","Barbados beach - Ben124. (CC BY 2.0)","Big Diomede 1 2014-08-17 - Ansgar Walk (CC BY-SA 3.0)","Travis Arket on the crab deck - travis arket (CC BY 2.0)","Bermuda Beaches - panoramio - Jeff Bellinger (CC BY-SA 3.0)","File:A melhor hora para visitar o morro é ao entardecer.JPG - CleideIsabel2 (CC BY-SA 3.0)","Cenote en Chichén Itzá, Yucatán, México - Luis Miguel Bugallo Sánchez (CC BY-SA 3.0)","001 El Castillo o templo de Kukulkan. Chichén Itzá, México. MPLC - Manuel de Corselas (CC BY-SA 3.0)","Chimborazo Volcano - Ecuador - Terpsichores (CC BY-SA 3.0)","Google Street View – Pan-American Trek – The Beauty of the Dalton Highway, Alaska - kevin dooley (CC BY 2.0)","Amazon river dolphin with mouth open - Jorge Andrade (CC BY 2.0)","Denali Mountain from Talkeetna Alaska - watts_photos (CC BY 2.0)","Falkland Islands Penguins 88 - Ben Tubby (CC BY 2.0)","Florida Everglades Alligator Waiting - jkeenan501 (CC BY 2.0)","Galapagos giant tortoise Geochelone elephantopus - Mfield, Matthew Field, http://www.photography.mattfield.com (CC BY-SA 3.0)","jinete jineteada doma - tucul_photo (CC BY-SA 2.0)","Grand Canyon, Colorado River (3467675993) - Alex Proimos from Sydney, Australia (CC BY 2.0)","Greenland-ice sheet hg - Hannes Grobe 20:10, 16 December 2007 (UTC) (CC BY-SA 2.5)","Dominican Republic Beach - https://www.flickr.com/photos/sarunas_b (CC BY-SA 2.0)","Churchill Wildlife Management Area polar bear12 - Ian Stewart (CC BY-SA 3.0)","Caribbean, the Caribbean Sea, more than 7,000 islands, islets, reefs, and cays - the West Indies - Nouhailler (CC BY-SA 2.0)","Beach scene at Current, Eleuthera - trishhartmann (CC BY 2.0)","Colombia - Coffee Triangle 012 - coffee plantation tour - mckaysavage (CC BY 2.0)","Portrait Man, Said be Christopher - themet (CC0)","This Is My Good Side - digitalART2 (CC BY 2.0)","Classic car (57 plymouth?)_Cuba 023 - hoyasmeg (CC BY 2.0)","Llamas, Andes, Bolivia - Fearghal O'Nuallain (CC BY 2.0)","Ilulissat Icebergs, Disko Bay, Greenland - kaet44 (CC BY 2.0)","Galapagos Marine Iguana, Baltra Island, Galapagos - A.Davey (CC BY 2.0)","Full Screen Plate Tectonics - subarcticmike (CC BY 2.0)","Prairie du Chien - Mississippi River Bridge - roger4336 (CC BY-SA 2.0)","Lower Missouri River - aimee castenell (CC BY-SA 2.0)","Viking landing - Joyce Hill (CC BY-SA 3.0)","Niagara Falls- Horseshoe Falls (1) - Mhsheikholeslami (CC BY-SA 4.0)","Calm sea, Beagle Channel, Tierra del Fuego, Argentina - Dimitry B (CC BY 2.0)","'Intermar Prosperity' - Orinoco River, 1979 - Kees De Ru (CC BY-SA 4.0)","Ship passing through Panama Canal 01 - Dozenist (CC BY-SA 3.0)","Paraná River, Rosario (2) - No machine-readable author provided. Pablo-flores assumed (based on copyright claims). (CC BY-SA 2.5)","Washington Capitol Hill - Arend Vermazeren (CC BY 2.0)","Corn Fields, Iowa Farm 7-13 (15277889101) - inkknife_2000 (7.5 million views +) (CC BY-SA 2.0)","Lake Poopó, Bolivia, 2020 (50308743598) - SentinelHub (CC BY 2.0)","El Castillo San Felipe Del Morro Old San Juan Puerto Rico - fortherock (CC BY-SA 2.0)","08.2012 Vorobek Bahamas - swimming pigs - cdorobek (CC BY 2.0)","Sargasso seaweed detail - Jonathan Wilkins (CC BY-SA 3.0)","New Life - A young sequoia growing over a fallen giant sequoia, Sequoia National Park 2018 - screaming_monkey (CC BY-SA 2.0)","Uros boat - wallygrom (CC BY-SA 2.0)","Caribou and Brooks Range, Arctic NWR - USFWS Headquarters (CC BY 2.0)","Carmacs-bridge across Yukon River - No machine-readable author provided. Janothird~commonswiki assumed (based on copyright claims). (CC BY-SA 3.0)","Umnak Unalaska.jpg - Image courtesy of MODIS Rapid Response Project at NASA/GSFC (Public domain)","Paine From The River Serrano (112179749).jpeg - Elba Gamonal (CC BY 3.0)","Blue ridge Mountains layered.jpg - Pdekyvere (CC BY-SA 4.0)","Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 169.JPG - Diego Delso (CC BY-SA 4.0)","Baja California Peninsula (MODIS 2021-10-06).jpg - MODIS Land Rapid Response Team, NASA GSFC (Public domain)","Ceiba tree in the Darien Jungle.jpg - Gustavo.ross (CC BY-SA 4.0)","80 - Machu Picchu - Juin 2009 - edit.jpg - Martin St-Amant (S23678) (CC BY-SA 3.0)","Punta Arenas Strait of Magellan.jpg - Entropy1963 (Public domain)","Sea ice terrain.jpg - Harley D. Nygren (Public domain)","00 1922 Drake Passage - (South America - Antarctic).jpg - W. Bulach (CC BY-SA 4.0)","The Pitons, Soufriere district, Saint Lucia.jpg - DavidMPyle (CC BY 4.0)","Popocatépetl Volcano with some ash - January 1st, 2021 (50794710088).jpg - Pierre Markuse from Hamm, Germany (CC BY 2.0)","Aerial view of the Amazon Rainforest.jpg - lubasi (CC BY-SA 2.0)","Space Shuttle Columbia launching.jpg - NASA (Public domain)","Sailing boat on the Saint Lawrence at Quebec City.jpg - Wilfredor (CC0)","Salto del Angel-Canaima-Venezuela07.JPG - Diego Delso (CC BY 3.0)","Monte Roraima e Kukenan Tepui no retorno a casa.jpg - Ney Teixeira de Freitas Guimarães Filho (CC BY-SA 4.0)","View of Mount Craig in southwest Rocky Mountain National Park, Colorado.jpg - WClarke (CC BY-SA 4.0)","Tornado im Bereich Hennessey und Stillwater, Oklahoma, 19. Mai 2010 VII.jpg - GerritR (CC BY-SA 4.0)","UshuaiaFinDelMundo.jpg - No machine-readable author provided. Heretiq assumed (based on copyright claims). (CC BY-SA 2.5)","Percé Rock from White Head, Percé, Quebec.jpg - Z3lvs (CC0)","Brown Bear eating Salmon, Katmai National Park (10106334255).jpg - Christoph Strässler from Oberdorf BL, Schweiz (CC BY-SA 2.0)","Itaipu Dam, aerial photograph.jpg - acediscovery (CC BY 4.0)","Mesquite Flat Sand Dunes Death Valley December 2013.jpg - King of Hearts (CC BY-SA 3.0)","14-Pan-American Highway (Peru)-nX-7.jpg - PsamatheM (CC BY-SA 4.0)","Big Bend Santa Elena Canyon 2006.JPG - Leaflet (Public domain)","Argentine Pampas.jpg - Luis Argerich from Buenos Aires, Argentina (CC BY 2.0)","Big Spy Hop, Laguna San Ignacio.jpg - Joe McKenna from San Diego, California (CC BY 2.0)","Lake Superior rocky shoreline (Split Rock Lighthouse, Minnesota, USA) 1 (22430890954).jpg - James St. John (CC BY 2.0)","Saglek Fjord Labrador 2008.JPG - Paul Gierszewski (Public domain)","BA-skyline-from-Rio-de-la-Plata-pier.jpg - Dan DeLuca (CC BY 2.0)"];
+const v = document.getElementById('v');
+const zvukZap = () => { v.muted = false; v.defaultMuted = false; v.removeAttribute('muted'); if (v.volume < 0.05) v.volume = 1; };
+zvukZap(); v.addEventListener('loadedmetadata', zvukZap); v.addEventListener('play', zvukZap);
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+const box = document.getElementById('chapters');
+CHAPTERS.forEach(([t, name]) => {
+  const b = document.createElement('button'); b.className = 'chap'; b.dataset.t = t;
+  b.innerHTML = '<b>' + fmt(t) + '</b><span></span>'; b.children[1].textContent = name;
+  b.onclick = () => { const go = () => { zvukZap(); v.currentTime = t; v.play().catch(() => {}); }; if (v.readyState >= 1) go(); else { v.addEventListener('loadedmetadata', go, { once: true }); v.load(); } v.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  box.appendChild(b);
+});
+v.addEventListener('timeupdate', () => { let cur = null; document.querySelectorAll('.chap').forEach(b => { b.classList.remove('now'); if (+b.dataset.t <= v.currentTime) cur = b; }); if (cur) cur.classList.add('now'); });
+if (!KREDITY.length) document.getElementById('kredbox').remove();
+else { const ul = document.getElementById('kredity'); KREDITY.forEach(k => { const li = document.createElement('li'); li.textContent = k; ul.appendChild(li); }); }
+</script>
+<script src="/videa/prehravac.js"></script>
+</body>
+</html>
